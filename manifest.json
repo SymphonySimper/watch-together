@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Watch Together",
+  "version": "0.1",
+  "description": "Sync play, pause and seek with a friend, peer to peer.",
+  "action": { "default_popup": "popup.html" },
+  "content_scripts": [{
+    "matches": ["<all_urls>"],
+    "js": ["content.js"],
+    "all_frames": true
+  }],
+  "web_accessible_resources": [{ "resources": ["trystero.mjs"], "matches": ["<all_urls>"] }]
+}
